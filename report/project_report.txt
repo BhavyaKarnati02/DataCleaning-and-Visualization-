@@ -1,0 +1,36 @@
+DATA CLEANING AND VISUALIZATION PROJECT
+
+Objective:
+To clean, preprocess, and analyze a real-world layoffs dataset and generate meaningful insights through visualization.
+
+Tools Used:
+
+* Python
+* Pandas
+* Matplotlib
+* NumPy
+
+Data Cleaning Steps:
+
+1. Loaded dataset using Pandas.
+2. Handled missing values.
+3. Checked and removed duplicates.
+4. Converted date columns into datetime format.
+5. Saved cleaned dataset.
+
+Visualizations:
+
+1. Top Companies by Layoffs
+2. Top Countries by Layoffs
+3. Layoffs Over Time
+4. Top Industries by Layoffs
+
+Insights:
+
+* Some companies experienced significantly higher layoffs.
+* Layoffs were concentrated in a few countries.
+* Layoff trends varied over time.
+* Certain industries were affected more than others.
+
+Conclusion:
+The project successfully transformed raw data into actionable insights through cleaning and visualization techniques.
